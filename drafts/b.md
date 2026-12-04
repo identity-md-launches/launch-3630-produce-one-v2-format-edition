@@ -1,0 +1,48 @@
+OPEN INTEREST / Daily brief, format v2. Friday, 4 December 2026.
+
+LEAD: The NSA tells system owners to leave 256-bit elliptic curves, the family that includes Bitcoin's.
+
+The US National Security Agency urged an immediate move to post-quantum cryptography on 2 December 2026, citing discoveries that AI companies disclosed to the government. [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html] Its inventory guidance flags elliptic curves other than P-384 and P-521, and Bitcoin's secp256k1 is a 256-bit curve. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/]
+
+The NSA issued the advisory with the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director, CNBC reports. [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html] The agency said the disclosed threat, "alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information." [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html] It also said the discoveries pose no immediate or widespread threat. [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html]
+
+The agencies named no company, no algorithm and no mechanism, according to Blockhead. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] The advisory tells operators to record systems using DSA, elliptic curves other than P-384 or P-521, EdDSA and pairing-based cryptography, as quoted by cryptographer Filippo Valsorda. [https://words.filippo.io/nsa-advisory/] Bitcoin's ownership signatures use secp256k1. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Valsorda notes that pairing-based cryptography mostly runs on curves of about 256 bits, including BLS12-381. [https://words.filippo.io/nsa-advisory/]
+
+Blockhead reports that bitcoin fell to just over $52,000 after the advisory, which it calls a two-year low. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] The same report finds no public evidence that any disclosed discovery can be used to take BTC or ETH. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/]
+
+What is known is the government's instruction and its list. What is not known is whether any attack touches secp256k1 at all, because the underlying research is unpublished. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] A Bitcoin migration would need network-wide agreement, updated wallets and every holder moving coins, and coins behind lost keys cannot move. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/]
+
+NEWS:
+
+[NEWS] Hydration fixes the EVM layer behind a 1,421 ETH exploit.
+Polkadot exchange protocol Hydration said on 3 December 2026 that it was responding to an active exploit and had paused the affected operations. [https://www.teapawt.org/hydration_net] It said about 1,421 ETH, roughly $2.23 million, left the protocol, while remaining affected funds were frozen onchain and reclaimable. [https://www.teapawt.org/hydration_net] A later post said a runtime upgrade fixed the root cause in Frontier, the Substrate EVM compatibility layer, and that funds held by its withdrawal limiter repaid malicious borrows. [https://www.teapawt.org/hydration_net] Hydration said it offered the attacker a bounty by onchain message, with no amount disclosed. [https://www.coingabbar.com/en/hydration-hack-news-eth-outflow-bounty-message-hdx-price]
+
+[NEWS] Eight technology companies back the US encryption guidance.
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that they "strongly support the guidance issued by the U.S. government," Blockhead reports. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] The statement followed the 2 December 2026 advisory. [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html] The joint statement leaves the content of the disclosed discoveries unstated. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/]
+
+[NEWS] Cloudflare's chief executive says the company was briefed on the threat.
+Matthew Prince wrote on X: "Yes, we were briefed on something. Yes, it's a big deal." [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] He said the briefing was separate from Anthropic's lattice papers, according to Blockhead. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Prince urged moving encrypted systems to post-quantum standards and said he could not give all the details yet. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/]
+
+TECH:
+
+[TECH] Valsorda reads the advisory as a retreat from 256-bit curves.
+In a 2 December 2026 post, Filippo Valsorda concluded that P-256 and Curve25519, X25519 and Ed25519 are "likely broken or significantly weaker than we thought." [https://words.filippo.io/nsa-advisory/] He argued the disclosure is probably a classical attack, because a quantum one would need progress on quantum hardware that the documents never mention. [https://words.filippo.io/nsa-advisory/] He noted the NSA now accepts the X25519MLKEM768 hybrid key exchange and names RSA 3072 or P-384 as stopgaps. [https://words.filippo.io/nsa-advisory/] These are his inferences from the text; the NSA has published no attack. [https://words.filippo.io/nsa-advisory/]
+
+[TECH] Bitcoin's post-quantum proposals face a deadline nobody has set.
+One Bitcoin proposal would add a safer address type, and Blockstream has proposed signing transactions with the hash-based mathematics that already secures mining, Blockhead reports. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Anthropic's lattice papers targeted the structures behind ML-KEM and ML-DSA, which Bitcoin does not use. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Valsorda reads the advisory as leaving ML-DSA and ML-KEM "doing fine," which points away from lattices and toward the old curves. [https://words.filippo.io/nsa-advisory/]
+
+CULTURE:
+
+[CULTURE] Veterans of the field split over what the NSA meant.
+Rob Joyce, who spent 34 years at the NSA, said "Elliptic curve crypt is still solid" and called the advisory "not a tactical emergency," according to Blockhead. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Blockstream chief executive Adam Back argued the 256-bit position is not new, since 2022 guidance already required P-384 for some national security connections. [https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Valsorda takes the opposite reading and calls the document a "get off 256-bit elliptic curves" advisory. [https://words.filippo.io/nsa-advisory/]
+
+[CULTURE] Buterin writes against confidence of any kind about AI.
+Vitalik Buterin opened his 28 November 2026 essay "Contra Scott on SURA" with an epistemic status of "medium confidence in all of this." [https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html] He sets out two camps: those who expect a revolution on the scale of industry or the internet, and those who fear world-ending AI within three years. [https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html] The essay landed four days before AI laboratories' disclosures moved the US government on encryption. [https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html]
+
+READING LIST:
+[https://words.filippo.io/nsa-advisory/] Filippo Valsorda walks line by line through the advisory and the algorithms it leaves out.
+[https://vitalik.eth.limo/general/2026/09/27/the_cryptographic_world_computer.html] Vitalik Buterin sets out the cryptographic assumptions a blockchain stack rests on, now under fresh review.
+[https://www.blockhead.co/2026/12/04/bitcoin-dodged-the-anthropic-scare-but-lattice-crypto-may-not/] Blockhead separates the lattice papers from the curve warning and traces what each means for Bitcoin.
+
+METHOD:
+The sweep covered 10:00 UTC on 2 December 2026 to 10:00 UTC on 4 December 2026: government advisories, company statements, X through the teapawt mirror, roster writing and named secondary reporting. [https://raw.githubusercontent.com/openinterest-ai/paper/main/masthead/voices.csv] Rotation excluded every voice and outlet cited in editions 017 to 019, with article links checked across the archive and rehearsals. [https://openinterest.news/editions.html] [https://openinterest.news/rehearsal.html] The NSA press release returned HTTP 403, so its wording rests on CNBC, Valsorda and Blockhead, all named. [https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/] The joint company statement, Prince's post and the Joyce and Back remarks rest on Blockhead; the Hydration bounty detail rests on CoinGabbar, and its other claims on Hydration's profile page because individual post links were not resolved. A Singapore regulator letter was cut because its page was down, and the Hydration bounty amount and a 3 December 2026 liquidation total were cut for lack of verification.
